@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FSharp_Symbolics\\NotebookPrototype\\NotebookPrototype\\NotebookPrototype\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{924814C9-76EA-4948-8798-BB9EB0589AA4}|NotebookPrototype.csproj|d:\\fsharp_symbolics\\notebookprototype\\notebookprototype\\notebookprototype\\controls\\colors.base.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{924814C9-76EA-4948-8798-BB9EB0589AA4}|NotebookPrototype.csproj|solutionrelative:controls\\colors.base.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924814C9-76EA-4948-8798-BB9EB0589AA4}|NotebookPrototype.csproj|d:\\fsharp_symbolics\\notebookprototype\\notebookprototype\\notebookprototype\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{924814C9-76EA-4948-8798-BB9EB0589AA4}|NotebookPrototype.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924814C9-76EA-4948-8798-BB9EB0589AA4}|NotebookPrototype.csproj|d:\\fsharp_symbolics\\notebookprototype\\notebookprototype\\notebookprototype\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{924814C9-76EA-4948-8798-BB9EB0589AA4}|NotebookPrototype.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{924814C9-76EA-4948-8798-BB9EB0589AA4}|NotebookPrototype.csproj|d:\\fsharp_symbolics\\notebookprototype\\notebookprototype\\notebookprototype\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{924814C9-76EA-4948-8798-BB9EB0589AA4}|NotebookPrototype.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Colors.Base.xaml",
+              "DocumentMoniker": "D:\\FSharp_Symbolics\\NotebookPrototype\\NotebookPrototype\\NotebookPrototype\\Controls\\Colors.Base.xaml",
+              "RelativeDocumentMoniker": "Controls\\Colors.Base.xaml",
+              "ToolTip": "D:\\FSharp_Symbolics\\NotebookPrototype\\NotebookPrototype\\NotebookPrototype\\Controls\\Colors.Base.xaml",
+              "RelativeToolTip": "Controls\\Colors.Base.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-01T22:04:53.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\FSharp_Symbolics\\NotebookPrototype\\NotebookPrototype\\NotebookPrototype\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "D:\\FSharp_Symbolics\\NotebookPrototype\\NotebookPrototype\\NotebookPrototype\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-01T22:03:35.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\FSharp_Symbolics\\NotebookPrototype\\NotebookPrototype\\NotebookPrototype\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\FSharp_Symbolics\\NotebookPrototype\\NotebookPrototype\\NotebookPrototype\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-01T22:00:41.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\FSharp_Symbolics\\NotebookPrototype\\NotebookPrototype\\NotebookPrototype\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\FSharp_Symbolics\\NotebookPrototype\\NotebookPrototype\\NotebookPrototype\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T22:00:37.296Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
